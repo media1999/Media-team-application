@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>V-FRAME 360 — Creative Media Audition Suite 2026</title>
+<meta name="description" content="V-FRAME 360 Creative Media Audition Suite 2026 — Join the crew. Photography, Videography, Content Writing, Editing, Dubbing & Hosting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="css/style.css">
+<script src="script.js"></script>
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+ 
+<div class="preloader" id="preloader">
+  <div class="preloader-logo">V–FRAME 360</div>
+  <div class="preloader-bar"></div>
+  <div class="preloader-pct" id="preloaderPct">LOADING EXPERIENCE — 0%</div>
+</div>
+
+<!-- ============ BACKGROUND LAYERS ============ -->
+<canvas id="bg-canvas"></canvas>
+<div class="bg-gradient-mesh"></div>
+<div class="bg-grid"></div>
+<div class="bg-vignette"></div>
+<div class="bg-noise"></div>
+<div class="cursor-spotlight" id="cursorSpotlight"></div>
+
+
+
+<!-- ============ CUSTOM CURSOR ============ -->
+<canvas class="cursor-trail-canvas" id="cursorTrail"></canvas>
+<div class="cursor-ring" id="cursorRing">
+  <span class="cursor-label" id="cursorLabel">View</span>
+  <svg class="cursor-icon" data-icon="camera" viewBox="0 0 24 24" fill="none"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="13" r="3.4" stroke="currentColor" stroke-width="1.6"/></svg>
+  <svg class="cursor-icon" data-icon="mic" viewBox="0 0 24 24" fill="none"><rect x="9" y="3" width="6" height="11" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M6 11a6 6 0 0 0 12 0M12 19v2M9 21h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  <svg class="cursor-icon" data-icon="pen" viewBox="0 0 24 24" fill="none"><path d="m4 20 1-4 12-12 3 3-12 12-4 1Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+  <svg class="cursor-icon" data-icon="edit" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h10M4 18h13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  <svg class="cursor-icon" data-icon="play" viewBox="0 0 24 24" fill="none"><path d="M7 5v14l12-7Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+  <svg class="cursor-icon" data-icon="apply" viewBox="0 0 24 24" fill="none"><path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- ============ SCROLL PROGRESS ============ -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ============ NAVIGATION ============ -->
+ 
+<nav class="navbar" id="navbar">
+  <a href="#hero" class="nav-logo"><span class="mark">V</span>FRAME<span class="gold">360</span></a>
+ 
+  <div class="nav-links" id="navLinks">
+      
+    <a href="#roles" class="nav-link">Roles</a>
+    <a href="#photography" class="nav-link">Photography</a>
+    <a href="#videography" class="nav-link">Videography</a>
+    <a href="#editor" class="nav-link">Editor</a>
+    <a href="#dubbing" class="nav-link">Dubbing</a>
+    <a href="#apply" class="nav-link">Apply</a>
+  </div>
+  <a href="#apply" class="nav-cta btn-magnetic">Join The Crew</a>
+  <button class="nav-toggle" id="navToggle"><span></span></button>
+</nav>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero-ring ring-1"></div>
+  <div class="hero-ring ring-2"></div>
+  <div class="hero-shard shard-1" data-depth="0.4"></div>
+  <div class="hero-shard shard-2" data-depth="0.7"></div>
+  <div class="hero-shard shard-3" data-depth="0.5"></div>
+  <div class="hero-shard shard-4" data-depth="0.6"></div>
+
+  <div class="hero-inner container">
+     <div class="logo-center"><img src="Vtmt logo 1.png" alt="Center Logo" class="nav-pp"></div>
+    <div class="hero-tagline reveal-up">Join V-Frame 360</div>
+
+    <h1 class="hero-title">
+      <span class="line"><span class="text-chrome">AUDITION</span></span>
+      <span class="line"><span class="text-gold-emboss">2026</span></span>
+    </h1>
+
+    <div class="hero-underline"></div>
+
+    <div class="hero-words reveal-up">
+      <span class="word">Create</span>
+      <span class="word">Collaborate</span>
+      <span class="word">Inspire</span>
+      <span class="word">Capture</span>
+      <span class="word">Edit</span>
+      <span class="word">Share</span>
+    </div>
+
+    <p class="body-lg reveal-up" style="max-width:640px">
+      A next-generation creative media audition experience — where photographers, filmmakers, writers,
+      editors, and voices converge to build the future of storytelling.
+    </p>
+
+    <div class="hero-cta-row reveal-up">
+      <span class="magnetic-wrap"><a href="#apply" class="btn btn-glass" data-cursor="apply">Join The Crew
+        <svg class="icon-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a></span>
+      <span class="magnetic-wrap"><a href="#roles" class="btn btn-outline" data-cursor="view">Explore Roles</a></span>
+    </div>
+  </div>
+
+  <div class="hero-scroll-cue">
+    <span>Scroll</span>
+    <div class="scroll-mouse"></div>
+  </div>
+</section>
+
+<div class="container"><div class="section-divider"></div></div>
+
+<!-- ============ OPEN ROLES GRID ============ -->
+<section class="roles-section" id="roles">
+  <div class="container">
+    <div class="section-header">
+      <div class="eyebrow">Open Roles · 2026</div>
+      <h2 class="heading-lg text-gradient">Five Crafts. One Crew.</h2>
+      <p class="body-lg">Behind every great story is a great team. Choose your craft and become
+        the creative force behind V-Frame 360's next chapter.</p>
+    </div>
+
+    <div class="roles-grid">
+      <!-- Photography -->
+      <div class="role-card photography reveal-scale" data-tilt>
+        <div class="role-card-inner">
+          <div class="role-card-media">
+            <div class="role-card-number">01</div>
+            <div class="role-card-icon">📷</div>
+            <img src="assets/images/photography.webp" alt="Photography role - V-Frame 360" loading="lazy">
+          </div>
+          <div class="role-card-body">
+            <h3>Photography</h3>
+            <p>Capture the moment. Freeze emotion in light.</p>
+            <div class="role-card-tags"><span>Camera</span><span>Lighting</span><span>Composition</span></div>
+            <a href="#photography" class="role-card-link">Discover Role
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Videography -->
+      <div class="role-card videography reveal-scale" data-tilt>
+        <div class="role-card-inner">
+          <div class="role-card-media">
+            <div class="role-card-number">02</div>
+            <div class="role-card-icon">🎬</div>
+            <img src="assets/images/videography.webp" alt="Videography role - V-Frame 360" loading="lazy">
+          </div>
+          <div class="role-card-body">
+            <h3>Videography</h3>
+            <p>Tell stories in motion. Craft cinema from chaos.</p>
+            <div class="role-card-tags"><span>Cinema</span><span>Gimbal</span><span>Color</span></div>
+            <a href="#videography" class="role-card-link">Discover Role
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Content Writer -->
+      <div class="role-card content-writer reveal-scale" data-tilt>
+        <div class="role-card-inner">
+          <div class="role-card-media">
+            <div class="role-card-number">03</div>
+            <div class="role-card-icon">✍️</div>
+            <img src="assets/images/content-writer.webp" alt="Content Writer role - V-Frame 360" loading="lazy">
+          </div>
+          <div class="role-card-body">
+            <h3>Content Writer</h3>
+            <p>Words that inspire. Ideas that move the world.</p>
+            <div class="role-card-tags"><span>Copy</span><span>Story</span><span>Strategy</span></div>
+            <a href="#writer" class="role-card-link">Discover Role
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Editor -->
+      <div class="role-card editor reveal-scale" data-tilt>
+        <div class="role-card-inner">
+          <div class="role-card-media">
+            <div class="role-card-number">04</div>
+            <div class="role-card-icon">🎞️</div>
+            <img src="assets/images/editor.webp" alt="Editor role - V-Frame 360" loading="lazy">
+          </div>
+          <div class="role-card-body">
+            <h3>Editor</h3>
+            <p>Edit. Enhance. Elevate. Shape raw footage into art.</p>
+            <div class="role-card-tags"><span>Timeline</span><span>VFX</span><span>Grade</span></div>
+            <a href="#editor" class="role-card-link">Discover Role
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dubbing & Hosting -->
+      <div class="role-card dubbing reveal-scale" data-tilt>
+        <div class="role-card-inner">
+          <div class="role-card-media">
+            <div class="role-card-number">05</div>
+            <div class="role-card-icon">🎙️</div>
+            <img src="assets/images/dubbing.webp" alt="Dubbing and Hosting role - V-Frame 360" loading="lazy">
+          </div>
+          <div class="role-card-body">
+            <h3>Dubbing & Hosting</h3>
+            <p>Be the voice. Lead the vibe. Own the stage.</p>
+            <div class="role-card-tags"><span>Voice</span><span>Stage</span><span>Podcast</span></div>
+            <a href="#dubbing" class="role-card-link">Discover Role
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="section-divider"></div></div>
+
+<!-- ============ PHOTOGRAPHY DETAIL ============ -->
+<section class="role-detail" id="photography" style="--accent: var(--gold);">
+  <div class="container">
+    <div class="role-detail-grid">
+      <div class="role-detail-content reveal-left">
+        <div class="role-num text-gradient">01</div>
+        <div class="eyebrow">Photography</div>
+        <h3 class="heading-md">Capture The Moment. <br>Freeze Emotion In Light.</h3>
+        <p class="body-lg">Every frame is a decision. As a V-Frame 360 photographer, you'll master light,
+          composition, and timing to turn fleeting moments into timeless visual stories — from portraits to
+          large-scale event coverage.</p>
+        <ul class="feature-list">
+          <li><span class="dot"></span>Own Mobile </li>
+          <li><span class="dot"></span>Good light skills</li>
+          <li><span class="dot"></span>Portrait, event & product photography</li>
+          <li><span class="dot"></span>RAW processing & color science</li>
+        </ul>
+        <span class="magnetic-wrap"><a href="#apply" class="btn btn-outline">Apply as Photographer
+          <svg class="icon-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a></span>
+      </div>
+      <div class="role-detail-visual reveal-right">
+        <div class="mascot-glow" style="background: radial-gradient(circle, rgba(255,207,112,0.5), transparent 70%);"></div>
+        <div class="mascot-frame" data-tilt-strong>
+          <img src="assets/images/photography.webp" alt="V-Frame 360 Photography mascot" loading="lazy">
+        </div>
+        <div class="floating-object photo-hud" style="top:6%; left:-6%; width:90px; height:90px; border-radius:50%;" data-depth="0.5">📷</div>
+        <div class="floating-object photo-hud" style="bottom:8%; right:-8%; width:100px; height:60px;" data-depth="0.7">ISO 400</div>
+        <div class="floating-object photo-hud" style="top:40%; right:-12%; width:70px; height:70px; border-radius:20px;" data-depth="0.4">f/1.8</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VIDEOGRAPHY DETAIL ============ -->
+<section class="role-detail reverse" id="videography" style="--accent: var(--neon-cyan);">
+  <div class="container">
+    <div class="role-detail-grid">
+      <div class="role-detail-content reveal-left">
+        <div class="role-num text-gradient">02</div>
+        <div class="eyebrow">Videography · Cinematography</div>
+        <h3 class="heading-md">We Don't Just Shoot. <br>We Create Cinema.</h3>
+        <p class="body-lg">Turning raw footage into visual stories. As a V-Frame 360 cinematographer, you'll
+          command RED cinema cameras and emotion frame by frame —
+          concept, shoot, grade, deliver.</p>
+        <ul class="feature-list">
+          <li><span class="dot"></span>Good mobile for Event Shoot </li>
+          <li><span class="dot"></span>cinematography & holiland m2 mic </li>
+          <li><span class="dot"></span>Lighting design & camera movement</li>
+          <li><span class="dot"></span>Color grading & visual storytelling</li>
+        </ul>
+        <span class="magnetic-wrap"><a href="#apply" class="btn btn-outline">Apply as Videographer
+          <svg class="icon-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a></span>
+      </div>
+      <div class="role-detail-visual reveal-right">
+        <div class="mascot-glow" style="background: radial-gradient(circle, rgba(52,245,255,0.5), transparent 70%);"></div>
+        <div class="mascot-frame" data-tilt-strong>
+          <img src="assets/images/videography.webp" alt="V-Frame 360 Videography mascot" loading="lazy">
+        </div>
+        <div class="floating-object photo-hud" style="top:8%; right:-8%; width:90px; height:90px; border-radius:50%;" data-depth="0.5">🎬</div>
+        <div class="floating-object photo-hud" style="bottom:10%; left:-8%; width:100px; height:60px;" data-depth="0.7">4K · 60FPS</div>
+        <div class="floating-object photo-hud" style="top:44%; left:-14%; width:70px; height:70px; border-radius:20px;" data-depth="0.4">🚁</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTENT WRITER DETAIL ============ -->
+<section class="role-detail" id="writer" style="--accent: var(--purple-glow);">
+  <div class="container">
+    <div class="role-detail-grid">
+      <div class="role-detail-content reveal-left">
+        <div class="role-num text-gradient">03</div>
+        <div class="eyebrow">Content Writer</div>
+        <h3 class="heading-md">Words That Inspire. <br>Ideas That Move Worlds.</h3>
+        <p class="body-lg">Great visuals need great words. As a V-Frame 360 content writer, you'll craft
+          scripts, captions and campaigns that give every frame its voice — powered by sharp strategy
+          and AI-assisted ideation.</p>
+        <ul class="feature-list">
+          <li><span class="dot"></span>Scriptwriting </li>
+          <li><span class="dot"></span>Social captions & brand voice</li>
+          <li><span class="dot"></span>content strategy</li>
+          <li><span class="dot"></span>AI-assisted ideation workflows</li>
+        </ul>
+        <span class="magnetic-wrap"><a href="#apply" class="btn btn-outline">Apply as Writer
+          <svg class="icon-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a></span>
+      </div>
+      <div class="role-detail-visual reveal-right">
+        <div class="mascot-glow" style="background: radial-gradient(circle, rgba(139,59,255,0.5), transparent 70%);"></div>
+        <div class="mascot-frame" data-tilt-strong>
+          <img src="assets/images/content-writer.webp" alt="V-Frame 360 Content Writer mascot" loading="lazy">
+        </div>
+        <div class="floating-object photo-hud" style="top:8%; left:-8%; width:90px; height:90px; border-radius:50%;" data-depth="0.5">✍️</div>
+        <div class="floating-object photo-hud" style="bottom:8%; right:-8%; width:110px; height:60px;" data-depth="0.7">Aa Draft</div>
+        <div class="floating-object photo-hud" style="top:42%; right:-14%; width:70px; height:70px; border-radius:20px;" data-depth="0.4">💡</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDITOR DETAIL ============ -->
+<section class="role-detail reverse" id="editor" style="--accent: #3dffb0;">
+  <div class="container">
+    <div class="role-detail-grid">
+      <div class="role-detail-content reveal-left">
+        <div class="role-num text-gradient">04</div>
+        <div class="eyebrow">Editor</div>
+        <h3 class="heading-md">Edit. Enhance. Elevate. <br>Shape Story From Chaos.</h3>
+        <p class="body-lg">Editing isn't just a skill — it's how we bring stories to life. As a V-Frame 360
+          editor, you'll live inside Premiere, DaVinci Resolve and After Effects, sculpting timelines,
+          motion graphics and sound design into finished masterpieces.</p>
+        <ul class="feature-list">
+          <li><span class="dot"></span>Premiere Pro, DaVinci Resolve, After Effects, any mobile apps</li>
+          <li><span class="dot"></span>Color grading & motion graphics</li>
+          <li><span class="dot"></span>Sound design & visual effects</li>
+          <li><span class="dot"></span>Footage → Edit → Enhance → Deliver</li>
+        </ul>
+        <span class="magnetic-wrap"><a href="#apply" class="btn btn-outline">Apply as Editor
+          <svg class="icon-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a></span>
+      </div>
+      <div class="role-detail-visual reveal-right">
+        <div class="mascot-glow" style="background: radial-gradient(circle, rgba(61,255,176,0.45), transparent 70%);"></div>
+        <div class="mascot-frame" data-tilt-strong>
+          <img src="assets/images/editor.webp" alt="V-Frame 360 Editor mascot" loading="lazy">
+        </div>
+        <div class="floating-object photo-hud" style="top:8%; right:-8%; width:90px; height:90px; border-radius:50%;" data-depth="0.5">🎞️</div>
+        <div class="floating-object photo-hud" style="bottom:8%; left:-10%; width:120px; height:60px;" data-depth="0.7">Timeline ▮▮▮</div>
+        <div class="floating-object photo-hud" style="top:42%; left:-14%; width:70px; height:70px; border-radius:20px;" data-depth="0.4">🎨</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DUBBING & HOSTING DETAIL ============ -->
+<section class="role-detail" id="dubbing" style="--accent: var(--magenta);">
+  <div class="container">
+    <div class="role-detail-grid">
+      <div class="role-detail-content reveal-left">
+        <div class="role-num text-gradient">05</div>
+        <div class="eyebrow">Dubbing & Hosting</div>
+        <h3 class="heading-md">Be The Voice. <br>Lead The Vibe.</h3>
+        <p class="body-lg">Every voice has a story, every stage has a moment — we bring both to life.
+          As a V-Frame 360 host, you'll command broadcast mics and live stages, turning voices into
+          experiences and moments into memories.</p>
+        <ul class="feature-list">
+          <li><span class="dot"></span>Broadcast mic & studio recording</li>
+          <li><span class="dot"></span>Event & stage hosting</li>
+          <li><span class="dot"></span>Voice-over & podcast production</li>
+          <li><span class="dot"></span>Corporate anchoring & promotions</li>
+        </ul>
+        <span class="magnetic-wrap"><a href="#apply" class="btn btn-outline">Apply as Host
+          <svg class="icon-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a></span>
+      </div>
+      <div class="role-detail-visual reveal-right">
+        <div class="mascot-glow" style="background: radial-gradient(circle, rgba(201,59,255,0.5), transparent 70%);"></div>
+        <div class="mascot-frame" data-tilt-strong>
+          <img src="assets/images/dubbing.webp" alt="V-Frame 360 Dubbing and Hosting mascot" loading="lazy">
+        </div>
+        <div class="floating-object photo-hud" style="top:8%; left:-8%; width:90px; height:90px; border-radius:50%;" data-depth="0.5">🎙️</div>
+        <div class="floating-object photo-hud" style="bottom:8%; right:-10%; width:120px; height:60px;" data-depth="0.7">〜〜 EQ 〜〜</div>
+        <div class="floating-object photo-hud" style="top:42%; right:-14%; width:70px; height:70px; border-radius:20px;" data-depth="0.4">🎧</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="section-divider"></div></div>
+
+<!-- ============ PROCESS STRIP ============ -->
+<section class="process-section">
+  <div class="container">
+    <div class="section-header">
+      <div class="eyebrow">The Pipeline</div>
+      <h2 class="heading-lg text-gradient">Concept To Delivery</h2>
+    </div>
+    <div class="process-track">
+      <div class="process-step reveal-up"><div class="num-circle">01</div><span class="label">Concept</span></div>
+      <div class="process-step reveal-up"><div class="num-circle">02</div><span class="label">Shoot</span></div>
+      <div class="process-step reveal-up"><div class="num-circle">03</div><span class="label">Edit</span></div>
+      <div class="process-step reveal-up"><div class="num-circle">04</div><span class="label">Grade</span></div>
+      <div class="process-step reveal-up"><div class="num-circle">05</div><span class="label">Deliver</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MANIFESTO ============ -->
+<section class="manifesto-section">
+  <div class="container">
+    <p class="eyebrow" style="justify-content:center;">Our Manifesto</p>
+    <p class="manifesto-quote reveal-up">
+      Behind every great story is a <span class="accent">great team.</span><br>
+      Be the <span class="text-gradient">creative force.</span>
+    </p>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final-cta" id="apply">
+  <div class="container">
+    <div class="cta-panel glass-panel reveal-scale">
+      <div class="cta-content">
+        <div class="eyebrow" style="justify-content:center;">Applications Open Now</div>
+        <h2 class="heading-lg text-gradient">Join The Crew.<br>Make Magic Together.</h2>
+        <p class="body-lg" style="max-width:560px; margin:20px auto 0;">
+          Create. Collaborate. Elevate. Five roles, one mission — scan below or click apply to
+          begin your V-Frame 360 audition journey.
+        </p>
+        <div class="hero-cta-row" style="margin-top:36px;">
+          <span class="magnetic-wrap"><a href="https://docs.google.com/forms/d/e/1FAIpQLSf0KoQsPH4kEl5Duq4xHpbFaSg7xkvGglhasbuHFwiCrhM9Zg/viewform?usp=header" target="_blank" rel="noopener" class="btn btn-gold" data-cursor="apply">Apply Now
+            <svg class="icon-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a></span>
+        </div>
+        <div class="cta-qr">
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://docs.google.com/forms/d/e/1FAIpQLSf0KoQsPH4kEl5Duq4xHpbFaSg7xkvGglhasbuHFwiCrhM9Zg/viewform?usp=header" alt="Scan to apply QR code">
+          <span>Scan To Apply</span>
+        </div>
+        <div class="hero-tagline reveal-up">Apply before 16.07.2026</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-panel glass-panel">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo"><span class="mark">V</span>FRAME<span class="gold">360</span></a>
+        <p class="body-md">Vel Tech Multi Tech Dr. Rangarajan Dr. Sakunthala Engineering College —
+          Creative Media Audition Suite 2026. An Autonomous Institution, Approved by AICTE, New Delhi
+          & Affiliated to Anna University, Chennai.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Roles</h4>
+          <a href="#photography">Photography</a>
+          <a href="#videography">Videography</a>
+          <a href="#writer">Content Writer</a>
+          <a href="#editor">Editor</a>
+          <a href="#dubbing">Dubbing & Hosting</a>
+        </div>
+        <div class="footer-col">
+          <h4>Suite</h4>
+          <a href="#roles">Open Roles</a>
+          <a href="#apply">Apply Now</a>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSf0KoQsPH4kEl5Duq4xHpbFaSg7xkvGglhasbuHFwiCrhM9Zg/viewform?usp=header" target="_blank" rel="noopener">Google Form</a>
+        </div>
+      </div>
+      <div class="footer-bottom" style="width:100%;">
+        <div class="social-icons">
+          <a href="#" aria-label="Instagram" data-cursor="view">📷</a>
+          <a href="#" aria-label="YouTube" data-cursor="view">▶</a>
+          <a href="#" aria-label="LinkedIn" data-cursor="view">in</a>
+          <a href="#" aria-label="Facebook" data-cursor="view">f</a>
+          <a href="#" aria-label="X" data-cursor="view">✕</a>
+        </div>
+        <div class="copyright">© 2026 V-FRAME 360 · Vel Tech Multi Tech. All rights reserved.</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
